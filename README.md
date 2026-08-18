@@ -117,6 +117,6 @@ The dashboard helps identify:
 
 ## 📷 Dashboard Preview
 
-Swiggy & Zomato Dashboard:- / 
+Swiggy & Zomato Dashboard:- / https://github.com/yashj2693-lgtm/Swiggy-Zomato-Analysis-PowerBI/blob/main/swiggy%20%26%20Zomato.pbix
 Swiggy & Zomato Dashboard Screen Short :- / https://github.com/yashj2693-lgtm/Swiggy-Zomato-Analysis-PowerBI/blob/main/Screenshot%20swiggy%20%26%20Zomato.png
 
